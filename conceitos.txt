@@ -1,0 +1,11 @@
+url um localizador e indentificador de recursos web
+
+
+http um idioma que permite a comunicação entre o navegador e site
+
+tcp  um protocolo a entrega confiável
+dos pacotes de dados ao destino.
+
+ip  uma sequência de números para formar uma identificação
+
+dns conversor de nome em ip 
